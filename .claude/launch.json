@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "selling-clone", "runtimeExecutable": "bun", "runtimeArgs": ["run", "--cwd", "selling-clone", "dev"], "port": 3100 }
+  ]
+}
