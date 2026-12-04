@@ -119,3 +119,5 @@ bun run test:browser            # Playwright browser tests (needs web too; first
 - Payment is mocked in `apps/worker/src/processors/orders.ts` — plug a real gateway (Stripe, Omise, 2C2P) into `process-payment`.
 - Seed images come from picsum.photos; uploaded images are served from R2.
 - Versions: BullMQ is pinned to 5.x (6.x moved to a pluggable Redis backend with a different API).
+#   e c o m m e r c e  
+ 
